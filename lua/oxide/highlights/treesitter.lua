@@ -58,6 +58,8 @@ function M.setup(colors, config)
 		["@type"] = { link = "Type" },
 		["@type.builtin"] = { fg = c.sky },
 		["@type.definition"] = { fg = c.sky },
+		-- Older Scala queries capture modifiers such as abstract as type qualifiers.
+		["@type.qualifier.scala"] = { link = "@keyword" },
 		["@module"] = { link = "Type" },
 		["@storageclass"] = { link = "StorageClass" },
 		["@structure"] = { link = "Structure" },

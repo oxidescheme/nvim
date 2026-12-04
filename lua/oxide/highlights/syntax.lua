@@ -61,6 +61,9 @@ function M.setup(colors, config)
 		Property = { fg = c.blue },
 		Parameter = { link = "Variable" },
 
+		-- Scala modifiers without Tree-sitter or semantic tokens
+		scalaKeywordModifier = { link = "Keyword" },
+
 		-- Configuration keys without Tree-sitter
 		yamlMappingKey = { link = "Property" },
 		tomlKey = { link = "Property" },

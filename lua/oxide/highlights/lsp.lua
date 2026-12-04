@@ -15,6 +15,7 @@ function M.setup(colors, config)
 		-- Let Treesitter distinguish constant macros from callable macros.
 		["@lsp.type.macro"] = {},
 		["@lsp.type.method"] = { link = "@function.method" },
+		["@lsp.type.modifier.scala"] = { link = "@keyword" },
 		["@lsp.type.namespace"] = { link = "@module" },
 		["@lsp.type.parameter"] = { link = "@variable.parameter" },
 		["@lsp.type.property"] = { link = "@property" },
@@ -22,6 +23,8 @@ function M.setup(colors, config)
 		["@lsp.type.type"] = { link = "@type" },
 		["@lsp.type.typeParameter"] = { link = "@type" },
 		["@lsp.type.variable"] = { link = "@variable" },
+		-- Metals can report calls and constructors as variables after type errors.
+		["@lsp.type.variable.scala"] = { link = "@none" },
 
 		-- LSP semantic token modifiers
 		-- Preserve each symbol's color when readonly or static.
